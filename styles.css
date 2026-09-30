@@ -20,7 +20,6 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    /* Tipografía más profesional */
     margin: 0;
     color: var(--text-color);
     background-color: #fff;
@@ -81,7 +80,6 @@ p {
 /* --- Header y Navegación V2 --- */
 .header-v2 {
     background: linear-gradient(135deg, var(--primary-color), #5c6bc0);
-    /* Gradiente profesional */
     color: white;
     padding: 15px 0;
     position: sticky;
@@ -123,25 +121,18 @@ p {
     margin: 0 40px;
 }
 
-/* Reemplaza la clase .logo-animated (Logo del menú superior) */
 .logo-animated {
     width: var(--logo-v2-size);
-    /* Fuerza el ancho a 180px */
     height: var(--logo-v2-size);
-    /* Fuerza el alto a 180px */
     object-fit: cover;
-    /* Mantiene la proporción sin aplastarse */
     border-radius: 50%;
-    /* Lo hace perfectamente redondo */
     background-color: white;
     padding: 10px;
     box-sizing: border-box;
-    /* Asegura que el padding no deforme el tamaño */
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
     animation: logoPulse 4s infinite;
 }
 
-/* Si no hay imagen de logo */
 .logo-text-animated {
     font-size: 3rem;
     color: var(--accent-color);
@@ -153,7 +144,6 @@ p {
 
 /* --- Hero Section V2 --- */
 .hero-v2 {
-    /* REEMPLAZA ESTA LÍNEA DE ABAJO: */
     background-image: url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=2000&auto=format&fit=crop');
     background-size: cover;
     background-position: center;
@@ -173,7 +163,6 @@ p {
     width: 100%;
     height: 100%;
     background: linear-gradient(135deg, rgba(63, 81, 181, 0.7), rgba(216, 27, 96, 0.7));
-    /* Capa de gradiente */
     z-index: 0;
 }
 
@@ -444,7 +433,9 @@ p {
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
 }
 
-/* --- Agenda (Calendario V2) --- */
+/* ==========================================
+   --- NUEVOS ESTILOS PARA FULLCALENDAR --- 
+   ========================================== */
 .calendar-container-v2 {
     max-width: 1000px;
     margin: 0 auto;
@@ -452,47 +443,42 @@ p {
     padding: 30px;
     border-radius: 20px;
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
-    text-align: center;
 }
 
 .calendar-v2 {
+    /* Quitamos el overflow hidden para que los menús del calendario se vean bien */
     border-radius: 15px;
-    overflow: hidden;
 }
 
-.calendar-v2 table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.calendar-v2 th {
+/* Modificamos la cabecera del calendario de Google para que combine con Keepchy */
+.fc-theme-standard th {
     background-color: var(--primary-color);
     color: white;
-    padding: 15px;
+    padding: 12px 0;
+    border-color: var(--primary-color) !important;
 }
 
-.calendar-v2 td {
-    width: 14%;
-    height: 50px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    text-align: center;
-    transition: background-color 0.3s ease;
+/* Hacemos que los números de los días se vean bien */
+.fc-daygrid-day-number {
+    color: var(--text-color);
+    padding: 8px !important;
+    text-decoration: none;
 }
 
-.calendar-v2 td.busy {
-    background-color: var(--secondary-color);
-    /* Rosa brillante para ocupado */
-    color: white;
-    border-radius: 10px;
+/* ¡AQUÍ ESTÁ EL COLOR AMARILLO PARA LOS DÍAS OCUPADOS! */
+.dia-ocupado {
+    background-color: var(--accent-color) !important;
+    /* Amarillo Keepchy */
+    opacity: 0.7 !important;
+    /* Un poco transparente para que se vea el número */
+    border: none !important;
 }
 
-.calendar-v2 td.weekend {
-    background-color: var(--light-bg);
-}
-
-.calendar-v2 td:not(.busy):not(.weekend):hover {
-    background-color: var(--accent-color-light);
+/* Estilo para los textos del evento dentro del cuadrito amarillo */
+.fc-event-title {
+    color: #333 !important;
+    font-weight: bold;
+    padding: 5px;
 }
 
 /* --- Contacto y Ubicación V2 --- */
@@ -546,13 +532,9 @@ p {
 
 .logo-sm {
     width: 80px;
-    /* Ancho exacto */
     height: 80px;
-    /* Alto exacto */
     object-fit: cover;
-    /* Mantiene proporción */
     border-radius: 50%;
-    /* Círculo perfecto */
     background-color: white;
     padding: 8px;
     box-sizing: border-box;

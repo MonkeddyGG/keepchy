@@ -7,6 +7,12 @@
     <title>Keepchy - Salón de Fiestas y Eventos | Ecatepec | Diversión y Magia</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- Script principal de FullCalendar -->
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+
+    <!-- Conector de Google Calendar (NUEVO) -->
+    <script src="https://cdn.jsdelivr.net/npm/@fullcalendar/google-calendar@6.1.15/index.global.min.js"></script>
 </head>
 
 <body>
@@ -20,9 +26,7 @@
                 <a href="#eventos">Eventos</a>
             </nav>
             <div class="logo-container-v2">
-                <!-- LOGO: Asegúrate de tener "logo.png" en tu carpeta, o borra la etiqueta <img> y usa el texto de abajo -->
                 <a href="#"><img src="./assets/keepchylogo.jpg" alt="Keepchy Logo" class="logo-animated"></a>
-                <!-- <a href="#" class="logo-text-animated">KEEPCHY</a> -->
             </div>
             <nav class="right-nav">
                 <a href="#galeria">Galería</a>
@@ -58,7 +62,6 @@
                     sea perfecto.</p>
             </div>
             <div class="conocenos-image-container">
-                <!-- Imagen real de salón/diversión -->
                 <img src="https://images.unsplash.com/photo-1566450653303-2614cbb292ea?q=80&w=800&auto=format&fit=crop"
                     alt="Instalaciones del Salón Keepchy">
                 <div class="image-overlay"></div>
@@ -162,9 +165,7 @@
         </div>
     </section>
 
-    <!-- Cotización, Agenda, Contacto (Siguen igual) -->
     <section id="cotizacion" class="section section-v2">
-        <!-- ... (código del formulario se mantiene igual) ... -->
         <h2>Cotización en Línea</h2>
         <form class="cotizacion-form-v2">
             <div class="form-group-v2">
@@ -194,6 +195,7 @@
         </form>
     </section>
 
+    <!-- La sección de agenda queda lista para recibir a FullCalendar -->
     <section id="agenda" class="section bg-light section-v2">
         <h2>Nuestra Agenda</h2>
         <div class="calendar-container-v2">
@@ -205,7 +207,6 @@
         <h2>Contacto y Ubicación</h2>
         <div class="contacto-container-v2">
             <div class="map-container-v2">
-                <!-- Se agregó un mapa de Google real usando iframe -->
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15031.57245585671!2d-99.0190538!3d19.6105345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1eef8315848bb%3A0xb35a0f5e1ff893b8!2sKeepchy%20-%20Salon%20de%20fiestas!5e0!3m2!1ses-419!2smx!4v1699999999999!5m2!1ses-419!2smx"
                     width="100%" height="300" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy"
